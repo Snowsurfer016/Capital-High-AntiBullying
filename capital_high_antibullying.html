@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Capital High School — Anti‑Bullying Resource Hub</title>
+  <meta name="description" content="Training materials, booklist, videos, and anonymous staff survey for bullying prevention at Capital High School." />
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#6ee7b7; --muted:#94a3b8; --glass: rgba(255,255,255,0.04);
+      --max-width:1100px;
+      font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0; background:linear-gradient(180deg,#071021 0%, #081426 100%); color:#e6eef6; -webkit-font-smoothing:antialiased}
+    a{color:var(--accent); text-decoration:none}
+    header{padding:28px 20px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid rgba(255,255,255,0.03);}
+    .brand{display:flex; gap:12px; align-items:center}
+    .logo{width:48px; height:48px; border-radius:8px; background:linear-gradient(135deg,#0ea5a0,#06b6d4); display:flex; align-items:center; justify-content:center; font-weight:700; color:#032;}
+    .title{font-size:1.05rem; font-weight:600}
+    nav a{margin-left:18px; font-size:0.95rem; color:var(--muted)}
+
+    main{max-width:var(--max-width); margin:28px auto; padding:18px}
+    .hero{display:grid; gap:16px; grid-template-columns:1fr; align-items:center; background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:22px; border-radius:12px; box-shadow: 0 6px 18px rgba(2,6,23,0.6)}
+    .hero h1{margin:0; font-size:clamp(1.25rem, 2.4vw, 1.9rem)}
+    .hero p{margin:0; color:var(--muted)}
+
+    .grid{display:grid; gap:18px; margin-top:18px}
+    .two{grid-template-columns:repeat(2, minmax(0,1fr))}
+    .three{grid-template-columns:repeat(3, minmax(0,1fr))}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:16px; border-radius:10px; border:1px solid rgba(255,255,255,0.03)}
+    .card h3{margin:0 0 8px 0}
+    .muted{color:var(--muted); font-size:0.95rem}
+
+    .btn{display:inline-block; background:linear-gradient(90deg,var(--accent),#60a5fa); color:#022; font-weight:700; padding:10px 14px; border-radius:10px}
+    .btn.secondary{background:transparent; border:1px solid rgba(255,255,255,0.06); color:var(--muted)}
+
+    ul{padding-left:18px}
+    .books li{margin-bottom:12px}
+
+    .videos iframe{width:100%; height:200px; border-radius:8px; border:0}
+
+    footer{margin-top:28px; padding:18px; text-align:center; color:var(--muted); font-size:0.9rem}
+
+    /* responsive */
+    @media(min-width:860px){
+      .hero{grid-template-columns:1fr 360px}
+      .grid.two{grid-template-columns:2fr 1fr}
+    }
+    @media(min-width:1100px){
+      .three{grid-template-columns:1fr 1fr 1fr}
+      .videos iframe{height:180px}
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">CH</div>
+      <div>
+        <div class="title">Capital High — Anti‑Bullying Resource Hub</div>
+        <div class="muted">Resources • Training • Staff Survey</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#resources">Resources</a>
+      <a href="#books">Booklist</a>
+      <a href="#videos">Videos</a>
+      <a href="#action">Take Action</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero card">
+      <div>
+        <h1>Supporting Capital High staff to prevent bullying</h1>
+        <p class="muted">Welcome — this hub contains training links, a recommended booklist, videos, and campaigns. Staff-only anonymous survey opens <strong>August 1, 2025</strong>.</p>
+        <p style="margin-top:12px">
+          <a class="btn" href="https://forms.office.com/r/45GFgE2kxS" target="_blank" rel="noopener noreferrer">Open Staff Survey (Microsoft Forms)</a>
+          <a class="btn secondary" href="https://forms.office.com/pages/designpagev2.aspx?origin=OfficeDotCom&lang=en-US&sessionid=a8efd827-d761-48ea-b411-f698b80ba790&route=CreateCenter&subpage=design&id=GOzcUUxfIE6MVfi6ThPv9HmjLtCjaNJKnEYIF_YLaaxUQkRHM01MODhNSUpESTlXU01QWjVMSTdENi4u" target="_blank" rel="noopener noreferrer" style="margin-left:10px">View Blank Form</a>
+        </p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px;align-items:flex-end">
+        <div class="card" style="width:100%">
+          <h3>Data & Privacy</h3>
+          <p class="muted">Data collected via Microsoft Forms and stored by UNM. Only the researcher will collect and enter data. Results will be shared with the preceptor, Tania Chavez, after collection completes.</p>
+        </div>
+        <div class="card" style="width:100%">
+          <h3>Quick Links</h3>
+          <p class="muted">Staff-only survey • Training materials • Booklist • Campaigns</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="resources" class="grid two" style="margin-top:20px">
+      <div class="card">
+        <h3>Training & Supporting Materials</h3>
+        <p class="muted">Curated links to reputable training resources and practical program guides.</p>
+        <ul>
+          <li><a href="https://www.stopbullying.gov/prevention/how-to-prevent-bullying" target="_blank" rel="noopener">How to Prevent Bullying — stopbullying.gov</a></li>
+          <li><a href="https://www.stoppestennu.nl/sites/default/files/uploads/stc11_bullying_program.doc_1.pdf" target="_blank" rel="noopener">Bullying Prevention Program (PDF)</a></li>
+          <li><a href="https://santafeimprov.org/community-programs-2/" target="_blank" rel="noopener">Santa Fe Improv — community programs</a></li>
+          <li><a href="https://www.aft.org/bullying-prevention-booklist-educators-and-parents" target="_blank" rel="noopener">AFT Bullying Prevention Booklist</a></li>
+          <li>Dr. Hayley Watson video series (below) and bio: <a href="https://openparachuteschools.com/about-dr-hayley-watson/" target="_blank" rel="noopener">About Dr. Hayley Watson</a></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Survey Notes</h3>
+        <p class="muted">The Likert-style staff survey (anonymous) will open <strong>August 1</strong> and is intended only for Capital High School staff. Please do not share the survey content outside staff. Data storage and handling follow UNM policies.</p>
+
+        <h4 style="margin-top:12px">Contact</h4>
+        <p class="muted">Researcher: Aly Stenberg<br/>Preceptor: Tania Chavez</p>
+      </div>
+    </section>
+
+    <section id="books" class="card" style="margin-top:18px">
+      <h3>Bullying Prevention — Book Recommendations</h3>
+      <p class="muted">Suggested readings for educators, parents, and teens.</p>
+      <ul class="books">
+        <li><strong>The Bully, the Bullied, and the Bystander</strong> — Barbara Coloroso<br/><span class="muted">Defines roles and offers strategies for teachers and parents across ages.</span></li>
+        <li><strong>Girl Wars: 12 Strategies that Will End Female Bullying</strong> — Cheryl Dellesega & Charisse Nixon<br/><span class="muted">Practical strategies to prevent and intervene in girl-to-girl bullying.</span></li>
+        <li><strong>It Gets Better</strong> — Dan Savage & Terry Miller<br/><span class="muted">Messages of support for LGBT youth with real-life accounts and encouragement.</span></li>
+        <li><strong>Odd Girl Out</strong> — Rachel Simmons<br/><span class="muted">Explores hidden relational aggression and tools to change culture among girls.</span></li>
+        <li><strong>Please Stop Laughing at Me</strong> — Jodee Blanco<br/><span class="muted">Memoir of prolonged bullying and recovery — useful for parents and teens.</span></li>
+        <li><strong>Speak Up and Get Along!</strong> — Scott Cooper<br/><span class="muted">21 strategies for friendship skills, assertiveness, and conflict mediation.</span></li>
+        <li><strong>Tornado Warning</strong> — Elin Stebbins Waldal<br/><span class="muted">A memoir that addresses teen dating violence and healing.</span></li>
+      </ul>
+    </section>
+
+    <section id="videos" class="grid three" style="margin-top:18px">
+      <div class="card videos">
+        <h3>Dr. Hayley Watson — Four-part Series</h3>
+        <div style="display:grid;gap:10px;margin-top:8px">
+          <iframe src="https://www.youtube.com/embed/8l7D2fBpyiE" title="Dr. Hayley Watson part 1" allowfullscreen></iframe>
+          <iframe src="https://www.youtube.com/embed/UAl7OHyCpFE" title="Dr. Hayley Watson part 2" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <div class="card videos">
+        <h3>Additional Videos</h3>
+        <div style="display:grid;gap:10px;margin-top:8px">
+          <iframe src="https://www.youtube.com/embed/jQyQtEWek24" title="Dr. Hayley Watson part 3" allowfullscreen></iframe>
+          <iframe src="https://www.youtube.com/embed/EOd66D-kXiI" title="Dr. Hayley Watson part 4" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Extra Media</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/watch?v=vrteTHeHecY" target="_blank" rel="noopener">Bullying prevention video</a></li>
+          <li><a href="https://www.youtube.com/watch?v=_Uzx6Defq8k" target="_blank" rel="noopener">Related practice video</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="action" class="card" style="margin-top:18px">
+      <h3>Take Action — Campaigns & Movements</h3>
+      <p class="muted">Ways to get involved and promote a safe school culture.</p>
+      <ul>
+        <li><a href="http://www.thebullyproject.com" target="_blank">The Bully Project Movement</a></li>
+        <li><a href="http://www.seventeen.com/entertainment/features/delete-digital-drama-badge" target="_blank">Delete Digital Drama (Seventeen)</a></li>
+        <li><a href="http://www.facebook.com/meanstinks" target="_blank">Mean Stinks (campaign)</a></li>
+        <li><a href="http://www.pacer.org/bullying/digitalpetition/" target="_blank">Sign the Digital Petition (PACER)</a></li>
+        <li><a href="http://www.cartoonnetwork.com/promos/stopbullying/index.html" target="_blank">Speak Up Campaign (Cartoon Network)</a></li>
+        <li><a href="http://savingourdaughters.org/take-the-oath-with-saving-our-daughters" target="_blank">Take the Oath Project</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      <div>Created for Capital High School — Researcher: Aly Stenberg (NURS 797)</div>
+      <div style="margin-top:8px">Data collected through Microsoft Forms; stored per UNM policies. <span class="muted">Last updated: June 23, 2025</span></div>
+    </footer>
+  </main>
+
+</body>
+</html>
